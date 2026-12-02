@@ -7,7 +7,7 @@ description: >-
 lang: en-GB
 
 # Set this once you have a custom domain, e.g. https://www.yourdomain.com
-url: ""
+url: "https://athirah-khaidir.github.io"
 baseurl: ""
 
 # Articles live in the _writing folder.
