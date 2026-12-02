@@ -1,0 +1,66 @@
+---
+layout: default
+---
+<section class="hero inner">
+  <p class="eyebrow">Senior Technical Writer · Kuala Lumpur</p>
+  <h1>I turn complex software into <em>clear paths forward.</em></h1>
+  <p class="lede">I write documentation for enterprise software, and before that I spent years explaining oil and gas technology to people who aren't engineers. Here's what I've picked up along the way.</p>
+  <p class="links"><a href="#work">Explore my work</a> <a href="#writing">Read the writing ↘</a></p>
+  <p class="principle">Good documentation should feel like someone switched the light on.</p>
+</section>
+
+<section class="section inner" id="work">
+  <h2>Work</h2>
+  <p class="section-intro">Most of what I've written lives behind company walls, so here's what I do rather than what I can show. Happy to talk through any of it.</p>
+  <ul class="cards">
+    <li class="card">
+      <p class="card-tag">Now</p>
+      <h3>Enterprise software documentation</h3>
+      <p>User guides, procedures and knowledge base articles for database and application development products used by large organisations.</p>
+    </li>
+    <li class="card">
+      <p class="card-tag">10 years in oil and gas</p>
+      <h3>Engineering magazine features</h3>
+      <p>Interviewed engineers, researchers and technologists, then turned drilling, chemistry and supply chain stories into features anyone could read.</p>
+    </li>
+    <li class="card">
+      <p class="card-tag">10 years in oil and gas</p>
+      <h3>Corporate communications</h3>
+      <p>Speeches, annual report content, press releases, intranet articles and technology brochures across three divisions.</p>
+    </li>
+  </ul>
+</section>
+
+<section class="section inner" id="writing">
+  <h2>Writing</h2>
+  <ul class="cards">
+    {% assign articles = site.writing | sort: "order" %}
+    {% for post in articles %}
+    <li class="card">
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      <p>{{ post.description }}</p>
+      <a class="more" href="{{ post.url | relative_url }}" aria-label="Read {{ post.title }}">Read →</a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="section inner" id="about">
+  <h2>About</h2>
+  <!-- TODO: rewrite this in your own words if you like. -->
+  <div class="about">
+    <div>
+      <p>Hi, I'm Athirah. I'm a senior technical writer in Kuala Lumpur, writing documentation for enterprise software.</p>
+      <p>I studied English Language and Literature, and I didn't start out technical. I've worked in IT and spent about ten years in oil and gas communications, interviewing engineers and turning what they told me into something anyone could follow.</p>
+    </div>
+    <div>
+      <p>These days I'm learning docs-as-code and writing about the practical side of the job: testing docs like a user, getting to grips with products I don't understand yet, and Git for writers who don't code all day.</p>
+      <p>When I'm not writing, you'll find me diving, trail running or buried in a book.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section inner" id="contact">
+  <h2>Let's talk</h2>
+  <p>Want to work together, or just talk shop about technical writing? Find me on <a href="https://www.linkedin.com/in/nurul-athirah-mohd-khaidir/" rel="me noopener" target="_blank">LinkedIn</a>.</p>
+</section>

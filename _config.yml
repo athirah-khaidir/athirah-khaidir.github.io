@@ -1,0 +1,38 @@
+# Site settings
+title: Nurul Athirah | Senior Technical Writer
+author: Nurul Athirah
+description: >-
+  Senior technical writer based in Kuala Lumpur. I turn complex software
+  into clear paths forward, and write about what I've learned along the way.
+lang: en-GB
+
+# Set this once you have a custom domain, e.g. https://www.yourdomain.com
+url: ""
+baseurl: ""
+
+# Articles live in the _writing folder.
+# Each one is published at /writing/<file-name>/
+collections:
+  writing:
+    output: true
+    permalink: /writing/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: writing
+    values:
+      layout: article
+
+markdown: kramdown
+kramdown:
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

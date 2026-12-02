@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<article class="article inner">
+  <header class="article-head">
+    <a class="back" href="{{ '/#writing' | relative_url }}">← All writing</a>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="standfirst">{{ page.description }}</p>{% endif %}
+    {% if page.date %}<p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time></p>{% endif %}
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+  <aside class="article-end">
+    <p>Enjoyed this? <a href="{{ '/#writing' | relative_url }}">Read more of my writing</a> or <a href="{{ '/#contact' | relative_url }}">say hello</a>.</p>
+  </aside>
+</article>
